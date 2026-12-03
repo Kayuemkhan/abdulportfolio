@@ -1,25 +1,18 @@
-import React, { useEffect, useState } from 'react'
-import ArrowUpwardIcon from '@material-ui/icons/ArrowUpward'
-import './ScrollToTop.css'
+import { useEffect, useState } from 'react'
+import Icon from '../Icons'
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false)
 
   useEffect(() => {
-    const toggleVisibility = () =>
-      window.pageYOffset > 500 ? setIsVisible(true) : setIsVisible(false)
-
-    window.addEventListener('scroll', toggleVisibility)
-    return () => window.removeEventListener('scroll', toggleVisibility)
+    const updateVisibility = () => setIsVisible(window.scrollY > 640)
+    window.addEventListener('scroll', updateVisibility, { passive: true })
+    return () => window.removeEventListener('scroll', updateVisibility)
   }, [])
 
-  return isVisible ? (
-    <div className='scroll-top'>
-      <a href='#top'>
-        <ArrowUpwardIcon fontSize='large' />
-      </a>
-    </div>
-  ) : null
+  if (!isVisible) return null
+
+  return <a className='back-to-top' href='#top' aria-label='Back to top'><Icon name='arrowUp' /></a>
 }
 
 export default ScrollToTop

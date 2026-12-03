@@ -1,64 +1,36 @@
-import GitHubIcon from '@material-ui/icons/GitHub'
-import LinkedInIcon from '@material-ui/icons/LinkedIn'
-import { about } from '../../portfolio'
-import './About.css'
+import Icon from '../Icons'
+import { hero, site } from '../../portfolio'
 
-const About = () => {
-  const { name, role, description, resume, social } = about
-
-  return (
-    <div className='about center'>
-      {name && (
-        <h1>
-          Hi, I am <span className='about__name'>{name}.</span>
-        </h1>
-      )}
-
-      {role && <h2 className='about__role'>A {role}.</h2>}
-
-      {/* Render the description with HTML tags */}
-      {description && (
-        <p
-          className='about__desc'
-          dangerouslySetInnerHTML={{ __html: description }}
-        />
-      )}
-
-      <div className='about__contact center'>
-        {resume && (
-          <a href={resume}>
-            <span type='button' className='btn btn--outline'>
-              Resume
-            </span>
-          </a>
-        )}
-
-        {social && (
-          <>
-            {social.github && (
-              <a
-                href={social.github}
-                aria-label='github'
-                className='link link--icon'
-              >
-                <GitHubIcon />
-              </a>
-            )}
-
-            {social.linkedin && (
-              <a
-                href={social.linkedin}
-                aria-label='linkedin'
-                className='link link--icon'
-              >
-                <LinkedInIcon />
-              </a>
-            )}
-          </>
-        )}
+const About = () => (
+  <section className='shell hero' aria-labelledby='hero-title'>
+    <div>
+      <p className='eyebrow'>{site.specialty}</p>
+      <h1 id='hero-title'>
+        {site.name} is a <span>{site.title}</span>.
+      </h1>
+      <p className='hero-intro'>{hero.description}</p>
+      <div className='hero-actions'>
+        <a className='button button-primary' href='#projects'>View My Work</a>
+        <a className='button' href={site.resumeUrl} target='_blank' rel='noopener noreferrer'>Download Resume</a>
+        <a className='button button-quiet' href={`mailto:${site.email}`}>Let&apos;s Talk</a>
+      </div>
+      <div className='social-row hero-socials' aria-label='Professional profiles'>
+        <a className='social-link' href={site.social.github} target='_blank' rel='noopener noreferrer' aria-label='Visit Abdul Kayuem on GitHub'>
+          <Icon name='github' />
+        </a>
+        <a className='social-link' href={site.social.linkedin} target='_blank' rel='noopener noreferrer' aria-label='Visit Abdul Kayuem on LinkedIn'>
+          <Icon name='linkedin' />
+        </a>
       </div>
     </div>
-  )
-}
+    <aside className='hero-panel' aria-label='Professional highlights'>
+      <p className='eyebrow'>Product engineering</p>
+      <p className='hero-panel-label'>{hero.headline}</p>
+      <ul className='proof-list'>
+        {hero.proof.map((item) => <li key={item}>{item}</li>)}
+      </ul>
+    </aside>
+  </section>
+)
 
 export default About

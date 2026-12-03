@@ -1,135 +1,191 @@
-const header = {
-  homepage: 'https://Kayuemkhan.github.io/abdulportfolio',
-  title: 'PORTFOLIO',
-}
-
-const about = {
+const site = {
   name: 'Abdul Kayuem',
-  role: 'Senior Mobile Engineer',
-  image: 'assets/profile.jpg', // <--- Add your image here
-  description:
-    'I’m a mobile app developer with more than <strong>Four years</strong> of experience in the software industry, specializing in <strong>Java, Kotlin, Android</strong>, and <strong>Flutter</strong>.' +
-    ' Over the years, I have developed complex systems for <strong>Banking Apps</strong>,<strong>Fintech</strong>, <strong>POS</strong>, <strong>Telemedicine</strong>, <strong>WebRTC</strong>, and <strong>E-commerce</strong> applications. I love building innovative and impactful software that improves the lives of a vast number of people.',
-  resume: 'https://drive.google.com/file/d/1AFhcUTvvDGE0UtWJ7K8XIeDWqJXIw_jL/view?usp=sharing',
+  title: 'Senior Mobile Engineer',
+  specialty: 'Android | Flutter | Product Engineering',
+  url: 'https://kayuemkhan.github.io/abdulportfolio/',
+  repositoryUrl: 'https://github.com/Kayuemkhan/abdulportfolio',
+  resumeUrl:
+    'https://drive.google.com/file/d/1AFhcUTvvDGE0UtWJ7K8XIeDWqJXIw_jL/view?usp=sharing',
+  email: 'dev.abdulkayuem@gmail.com',
+  location: 'Dhaka, Bangladesh',
+  remoteAvailable: true,
   social: {
-    linkedin: 'https://www.linkedin.com/in/abdulkayuem/',
     github: 'https://github.com/Kayuemkhan',
+    linkedin: 'https://www.linkedin.com/in/abdulkayuem/',
   },
 }
+
+const hero = {
+  headline: 'Senior Mobile Engineer building secure, scalable Android and Flutter products.',
+  description:
+    'I build production-grade mobile applications across banking, fintech, VoIP, enterprise, and e-commerce. With 6+ years of experience, I focus on architecture, performance, security, and end-to-end product delivery.',
+  proof: ['10+ Production Apps', '4M+ Active Users', 'Banking', 'VoIP', 'Enterprise', 'E-commerce'],
+}
+
+const impact = [
+  { value: '6+', label: 'Years of experience' },
+  { value: '10+', label: 'Production apps' },
+  { value: '4M+', label: 'Active users' },
+  { value: 'Android + Flutter', label: 'Mobile platforms' },
+  { value: 'Banking · VoIP · Enterprise', label: 'Complex product domains' },
+]
+
+const about = {
+  title: 'Engineering with the whole product in view.',
+  paragraphs: [
+    'I take mobile products from requirements to production: shaping technical approaches, making architecture decisions, and delivering Android and Flutter experiences that hold up in real use.',
+    'My work spans secure, high-traffic products and the details that make them dependable—API integration, offline behaviour, performance, networking, compatibility, and production troubleshooting.',
+    'I work closely with backend, design, QA, and product teams, bringing clear implementation ownership while keeping technical choices grounded in customer and business needs.',
+  ],
+}
+
+const experience = [
+  {
+    company: 'Genuity Systems',
+    role: 'Software Engineer (Android)',
+    dates: 'October 2022 – Present',
+    responsibilities: [
+      'Modernized Java code to Kotlin for a banking application.',
+      'Diagnosed and fixed issues in a VoIP calling application.',
+    ],
+    technologies: ['Android', 'Kotlin', 'Java', 'VoIP'],
+    outcome: 'TODO: Add a verified measurable outcome.',
+  },
+  {
+    company: 'Augmenify Infotech Pvt. Ltd.',
+    role: 'Backend Developer',
+    dates: 'August 2020 – November 2020',
+    responsibilities: [
+      'Built and documented a serverless web application for the hotel industry, including Flask-based JWT authentication and REST APIs.',
+      'Redeveloped account management, scheduling, and time-tracking capabilities using Amazon API Gateway, AWS Lambda, and DynamoDB.',
+    ],
+    technologies: ['Flask', 'REST APIs', 'AWS Lambda', 'DynamoDB'],
+    outcome: 'TODO: Add a verified measurable outcome.',
+  },
+]
 
 const projects = [
   {
     name: 'DBL Go',
-    description:
-      'Converted the Dhaka Bank Go app from Java to Kotlin, upgraded the UI with the latest architecture, ' +
-      'and optimized performance, serving over <strong>100,000 users</strong>, solved security issues detected by Dhaka Bank securities.',
-    stack: ['Android', 'Kotlin', 'Firebase', 'REST'],
-    sourceCode: 'https://play.google.com/store/apps/details?id=com.gplex.dhakabank&hl=en&gl=US',
+    category: 'Banking application',
+    problem: 'A banking app required modernization of its codebase, architecture, and user interface.',
+    role: 'Android engineer',
+    implementation: [
+      'Modernized the app from Java to Kotlin.',
+      'Updated architecture and UI.',
+      'Improved performance and addressed security issues.',
+    ],
+    challenge: 'Modernizing an established banking product while prioritizing performance and security.',
+    impact: 'Served more than 100,000 users.',
+    stack: ['Android', 'Kotlin', 'Java'],
+    links: {
+      googlePlay: 'https://play.google.com/store/apps/details?id=com.gplex.dhakabank&hl=en&gl=US',
+    },
   },
   {
-    name: 'Picky - Online Shopping BD',
-    description:
-      'Enhanced the design and implementation of an e-commerce app Picky with over <strong>50,000 downloads</strong> and ' +
-      'integrated a payment gateway, saving time for 20 Riders.',
-    stack: ['Flutter', 'Getx', 'REST', 'Firebase', 'ShoreBird'],
-    sourceCode: 'https://play.google.com/store/apps/details?id=com.haitsofts.picky&hl=en&gl=US',
-    livePreview: 'https://apps.apple.com/us/app/picky-online-shopping-bd/id1613911394',
+    name: 'Picky – Online Shopping BD',
+    category: 'E-commerce application',
+    problem: 'A consumer shopping app needed product and payment experiences for its growing mobile audience.',
+    role: 'Flutter engineer',
+    implementation: [
+      'Enhanced the design and implementation of the Flutter application.',
+      'Integrated a payment gateway.',
+      'Supported release delivery with Firebase and Shorebird.',
+    ],
+    challenge: 'Delivering reliable commerce and payment flows for a consumer mobile product.',
+    impact: 'More than 50,000 downloads.',
+    stack: ['Flutter', 'GetX', 'REST APIs', 'Firebase', 'Shorebird'],
+    links: {
+      googlePlay: 'https://play.google.com/store/apps/details?id=com.haitsofts.picky&hl=en&gl=US',
+      appStore: 'https://apps.apple.com/us/app/picky-online-shopping-bd/id1613911394',
+    },
   },
   {
     name: 'Foxy Pizza',
-    description:
-      'Pizza Delivery, Takeaway, & Eat in. Provides all possible ways of ordering the most delicious pizza in the city.',
-    stack: ['Flutter', 'Getx', 'REST', 'Firebase'],
-    sourceCode: 'https://play.google.com/store/apps/details?id=com.foxy.user&hl=en&gl=US',
-    livePreview: 'https://apps.apple.com/us/app/foxy-pizza/id1660795503',
+    category: 'Food ordering and delivery',
+    problem: 'Customers needed a mobile path for delivery, takeaway, and eat-in ordering.',
+    role: 'Flutter engineer',
+    implementation: [
+      'Built mobile ordering experiences with Flutter and GetX.',
+      'Integrated REST APIs and Firebase services.',
+    ],
+    challenge: 'Supporting multiple food-ordering journeys in one product.',
+    stack: ['Flutter', 'GetX', 'REST APIs', 'Firebase'],
+    links: {
+      googlePlay: 'https://play.google.com/store/apps/details?id=com.foxy.user&hl=en&gl=US',
+      appStore: 'https://apps.apple.com/us/app/foxy-pizza/id1660795503',
+    },
   },
   {
     name: 'PBX App',
-    description:
-      'Integrated a real-time chat system and improved VOIP call handling, boosting <strong>daily active users by 25%</strong> in the US. ' +
-      'Ensured compliance with <strong>OWASP top 10 security standards</strong>.',
-    stack: ['Android', 'Kotlin', 'WebRTC', 'REST', 'Firebase'],
-    sourceCode: 'https://play.google.com/store/apps/details?id=com.gtalkpbx&hl=en&gl=US',
+    category: 'VoIP and real-time communication',
+    problem: 'A communication product needed more dependable calling and real-time chat capabilities.',
+    role: 'Android engineer',
+    implementation: [
+      'Integrated a real-time chat system.',
+      'Improved VoIP call handling.',
+      'Worked to meet OWASP Top 10 security standards.',
+    ],
+    challenge: 'Improving real-time communication while keeping application security in focus.',
+    impact: 'Daily active users increased by 25% in the US.',
+    stack: ['Android', 'Kotlin', 'WebRTC', 'REST APIs', 'Firebase'],
+    links: {
+      googlePlay: 'https://play.google.com/store/apps/details?id=com.gtalkpbx&hl=en&gl=US',
+    },
   },
   {
     name: 'Partex Cables Sales App',
-    description:
-      'Developed a fintech mobile sales app serving <strong>10,000+ dealerships</strong>, contributing to over <strong>$1M in revenue growth</strong> ' +
-      'within the first year by streamlining order processing and sales tracking.',
-    stack: ['Flutter', 'REST', 'Firebase', 'MySQL'],
+    category: 'Fintech sales application',
+    problem: 'Sales teams needed streamlined order processing and sales tracking on mobile.',
+    role: 'Flutter engineer',
+    implementation: [
+      'Developed a mobile sales application for dealership workflows.',
+      'Integrated REST APIs, Firebase, and MySQL-backed data flows.',
+    ],
+    challenge: 'Supporting sales and order-processing workflows for a broad dealership network.',
+    impact: 'Served 10,000+ dealerships and contributed to reported revenue growth of over $1M in its first year.',
+    stack: ['Flutter', 'REST APIs', 'Firebase', 'MySQL'],
+    links: {},
   },
   {
     name: 'Ajinomoto HRM',
-    description:
-      'Delivered Android & iOS HRM apps for Ajinomoto Bangladesh, increasing <strong>employee engagement by 50%</strong> within 3 months of launch.',
-    stack: ['Flutter', 'REST', 'Firebase'],
+    category: 'Enterprise HRM application',
+    problem: 'Employees needed mobile access to human-resource management workflows across Android and iOS.',
+    role: 'Flutter engineer',
+    implementation: [
+      'Delivered Android and iOS HRM applications using Flutter.',
+      'Integrated REST APIs and Firebase services.',
+    ],
+    challenge: 'Delivering a cross-platform enterprise mobile experience.',
+    impact: 'Employee engagement increased by 50% within three months of launch.',
+    stack: ['Flutter', 'REST APIs', 'Firebase'],
+    links: {},
+  },
+]
+
+const skillGroups = [
+  { title: 'Mobile', skills: ['Kotlin', 'Java', 'Android SDK', 'Jetpack Compose', 'Dart', 'Flutter'] },
+  {
+    title: 'Architecture',
+    skills: ['MVVM', 'Clean Architecture', 'Modular Architecture', 'Repository Pattern', 'Dependency Injection', 'Offline-first Architecture'],
   },
   {
-    name: 'Freshness Detector',
-    description:
-      'Open-source project using <strong>TensorFlow Lite</strong> to classify fruits and vegetables as fresh or stale. ' +
-      'Currently upgrading with <strong>YOLOv8</strong> on 12,000+ dataset for improved accuracy.',
-    stack: ['Android', 'TensorFlow Lite', 'ML Kit', 'Flutter'],
-    sourceCode: 'https://github.com/Kayuemkhan/Freshness-Detector',
+    title: 'Android ecosystem',
+    skills: ['Coroutines', 'Flow & StateFlow', 'Room', 'Retrofit', 'OkHttp', 'Hilt / Dagger', 'WorkManager', 'DataStore', 'Services & Broadcast Receivers'],
   },
-]
-
-
-const experience = [
-
+  { title: 'Flutter ecosystem', skills: ['GetX', 'State Management', 'Platform Channels', 'Firebase', 'Push Notifications', 'Localization'] },
+  { title: 'Backend & data', skills: ['REST APIs', 'Node.js', 'Express', 'MySQL', 'SQLite'] },
   {
-    name: 'Project 1',
-    description:
-      'Amet asperiores et impedit aliquam consectetur? Voluptates sed a nulla ipsa officia et esse aliquam',
-    stack: ['SASS', 'TypeScript', 'React'],
-    sourceCode: 'https://github.com',
-    livePreview: 'https://github.com',
+    title: 'Engineering',
+    skills: ['Git', 'CI/CD', 'Unit Testing', 'Application Security', 'Performance Optimization', 'Code Review', 'Agile Collaboration', 'Material Design'],
   },
 ]
 
-const skills = [
-  'Java',
-  'Kotlin',
-  'Dart',
-  'SQL',
-
-  'Android',
-  'Flutter',
-  'Clean Architecture',
-  'MVVM',
-  'GetX',
-  'Provider',
-
-  'REST API',
-  'WebRTC',
-  'Firebase',
-
-  'Material UI',
-
-  'Machine Learning',
-  'ML Kit',
-  'TensorFlow',
-
-  'SQLite',
-  'MySQL',
-
-  'Git',
-  'CI/CD',
-  'Fastlane',
-  'Gradle',
-
-  'Agile Development',
-  'Trello',
+const approach = [
+  { title: 'Architecture before complexity', text: 'Choose clear boundaries and patterns that make a product easier to extend, test, and support.' },
+  { title: 'Secure and maintainable delivery', text: 'Build with security, readability, and practical operational ownership from the start.' },
+  { title: 'Performance and reliability', text: 'Pay attention to responsiveness, networking, offline behaviour, and the production details users notice.' },
+  { title: 'Product-aware collaboration', text: 'Work across design, QA, backend, and product to turn constraints into a coherent customer experience.' },
 ]
 
-
-const contact = {
-  email: 'dev.abdulkayuem@gmail.com',
-  phone: '+8801684762673',
-  linkedin: 'https://www.linkedin.com/in/abdulkayuem/',
-  github: 'https://github.com/Kayuemkhan',
-  location: 'Dhaka, Bangladesh',
-}
-
-
-export { header, about, projects, skills, contact,experience }
+export { site, hero, impact, about, experience, projects, skillGroups, approach }

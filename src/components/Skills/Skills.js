@@ -1,22 +1,18 @@
-import uniqid from 'uniqid'
-import { skills } from '../../portfolio'
-import './Skills.css'
+import { skillGroups } from '../../portfolio'
 
-const Skills = () => {
-  if (!skills.length) return null
-
-  return (
-    <section className='section skills' id='skills'>
-      <h2 className='section__title'>Skills</h2>
-      <ul className='skills__list'>
-        {skills.map((skill) => (
-          <li key={uniqid()} className='skills__list-item btn btn--plain'>
-            {skill}
-          </li>
-        ))}
-      </ul>
-    </section>
-  )
-}
+const Skills = () => (
+  <section className='section shell' id='skills' aria-labelledby='skills-title'>
+    <p className='section-kicker'>Technical expertise</p>
+    <h2 className='section-heading' id='skills-title'>Tools and practices for dependable mobile delivery.</h2>
+    <div className='skills-layout'>
+      {skillGroups.map((group) => (
+        <article className='skill-group' key={group.title}>
+          <h3 className='skill-title'>{group.title}</h3>
+          <ul className='skill-list'>{group.skills.map((skill) => <li className='tag' key={skill}>{skill}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+  </section>
+)
 
 export default Skills

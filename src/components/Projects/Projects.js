@@ -1,22 +1,15 @@
-import uniqid from 'uniqid'
 import { projects } from '../../portfolio'
 import ProjectContainer from '../ProjectContainer/ProjectContainer'
-import './Projects.css'
 
-const Projects = () => {
-  if (!projects.length) return null
-
-  return (
-    <section id='projects' className='section projects'>
-      <h2 className='section__title'>Glimps of my work</h2>
-
-      <div className='projects__grid'>
-        {projects.map((project) => (
-          <ProjectContainer key={uniqid()} project={project} />
-        ))}
-      </div>
-    </section>
-  )
-}
+const Projects = () => (
+  <section className='section shell' id='projects' aria-labelledby='projects-title'>
+    <p className='section-kicker'>Selected work</p>
+    <h2 className='section-heading' id='projects-title'>Mobile products built for real-world complexity.</h2>
+    <p className='section-intro'>A selection of verified work across banking, commerce, food delivery, communication, and enterprise systems.</p>
+    <div className='projects-grid'>
+      {projects.map((project) => <ProjectContainer key={project.name} project={project} />)}
+    </div>
+  </section>
+)
 
 export default Projects

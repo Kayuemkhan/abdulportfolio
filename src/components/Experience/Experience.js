@@ -1,25 +1,25 @@
-import uniqid from 'uniqid'
-import ExperienceContainer from '../ProjectContainer/ExperienceContainer'
-
 import { experience } from '../../portfolio'
-import './Experience.css'
 
-
-const Experience = () => {
-    if (!experience.length) return null
-  
-    return (
-      <section id='experience' className='section experience'>
-        <h2 className='section__title'>Experience</h2>
-  
-        <div className='projects__grid'>
-          {experience.map((experiences) => (
-            <ExperienceContainer key={uniqid()} experiences={experiences} />
-          ))}
-        </div>
-      </section>
-    )
-  }
-  
+const Experience = () => (
+  <section className='section shell' id='experience' aria-labelledby='experience-title'>
+    <p className='section-kicker'>Experience</p>
+    <h2 className='section-heading' id='experience-title'>Implementation ownership across mobile and backend systems.</h2>
+    <div className='timeline'>
+      {experience.map((item) => (
+        <article className='experience-card' key={`${item.company}-${item.dates}`}>
+          <div>
+            <p className='experience-date'>{item.dates}</p>
+            <h3>{item.company}</h3>
+            <p className='experience-role'>{item.role}</p>
+          </div>
+          <div className='experience-details'>
+            <ul>{item.responsibilities.map((responsibility) => <li key={responsibility}>{responsibility}</li>)}</ul>
+            <ul className='tag-list'>{item.technologies.map((technology) => <li className='tag' key={technology}>{technology}</li>)}</ul>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+)
 
 export default Experience

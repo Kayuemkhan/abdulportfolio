@@ -1,24 +1,16 @@
-import { header } from '../../portfolio'
+import { site } from '../../portfolio'
 import Navbar from '../Navbar/Navbar'
-import './Header.css'
 
-const Header = () => {
-  const { homepage, title } = header
-
-  return (
-    <header className='header center'>
-      <h3>
-        {homepage ? (
-          <a href={homepage} className='link'>
-            {title}
-          </a>
-        ) : (
-          title
-        )}
-      </h3>
+const Header = () => (
+  <header className='site-header'>
+    <div className='shell header-inner'>
+      <a className='brand' href='#top' aria-label={`${site.name}, back to top`}>
+        <span className='brand-mark' aria-hidden='true'>AK</span>
+        <span>{site.name}</span>
+      </a>
       <Navbar />
-    </header>
-  )
-}
+    </div>
+  </header>
+)
 
 export default Header
