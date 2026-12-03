@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/abdulportfolio/static/css/main.cb31ac0b.css",
-    "main.js": "/abdulportfolio/static/js/main.80c8a46f.js",
-    "static/media/App_Store_(iOS).svg.png": "/abdulportfolio/static/media/App_Store_(iOS).svg.9672c7659d6cd4a160d1.png",
-    "static/media/playstore.png": "/abdulportfolio/static/media/playstore.23f630669d8da5a9a1e4.png",
+    "main.css": "/abdulportfolio/static/css/main.cadc7f89.css",
+    "main.js": "/abdulportfolio/static/js/main.4113a7ef.js",
     "index.html": "/abdulportfolio/index.html",
-    "main.cb31ac0b.css.map": "/abdulportfolio/static/css/main.cb31ac0b.css.map",
-    "main.80c8a46f.js.map": "/abdulportfolio/static/js/main.80c8a46f.js.map"
+    "main.cadc7f89.css.map": "/abdulportfolio/static/css/main.cadc7f89.css.map",
+    "main.4113a7ef.js.map": "/abdulportfolio/static/js/main.4113a7ef.js.map"
   },
   "entrypoints": [
-    "static/css/main.cb31ac0b.css",
-    "static/js/main.80c8a46f.js"
+    "static/css/main.cadc7f89.css",
+    "static/js/main.4113a7ef.js"
   ]
 }

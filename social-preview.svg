@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Abdul Kayuem — Senior Mobile Engineer</title>
+  <desc id="desc">Android, Flutter, and Product Engineering</desc>
+  <rect width="1200" height="630" fill="#101827"/>
+  <rect x="70" y="76" width="1060" height="478" rx="28" fill="#182335" stroke="#33435a" stroke-width="2"/>
+  <rect x="116" y="125" width="84" height="84" rx="20" fill="#116466"/>
+  <text x="139" y="179" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">AK</text>
+  <text x="116" y="287" fill="#63c5be" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">ANDROID · FLUTTER · PRODUCT ENGINEERING</text>
+  <text x="116" y="373" fill="#f4f7fb" font-family="Arial, sans-serif" font-size="68" font-weight="700">Abdul Kayuem</text>
+  <text x="116" y="434" fill="#b2c0d5" font-family="Arial, sans-serif" font-size="36">Senior Mobile Engineer</text>
+  <line x1="116" y1="481" x2="1084" y2="481" stroke="#33435a" stroke-width="2"/>
+  <text x="116" y="522" fill="#b2c0d5" font-family="Arial, sans-serif" font-size="24">Secure, scalable Android and Flutter products</text>
+</svg>
