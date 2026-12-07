@@ -1,10 +1,10 @@
 {
-  "name": "Abdul Kayuem | Senior Mobile Engineer",
+  "name": "Abdul Kayuem | Senior Mobile Engineer & Mobile Team Lead",
   "short_name": "Abdul Kayuem",
   "start_url": "/abdulportfolio/",
   "display": "standalone",
-  "background_color": "#f7f9fc",
-  "theme_color": "#116466",
+  "background_color": "#ffffff",
+  "theme_color": "#0d2038",
   "icons": [
     {
       "src": "/abdulportfolio/favicon.svg",
