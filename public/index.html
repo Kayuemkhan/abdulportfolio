@@ -7,8 +7,7 @@
   <meta name="color-scheme" content="light only" />
 
   <title>Abdul Kayuem | Senior Mobile Engineer &amp; Mobile Team Lead</title>
-  <meta name="description" content="Senior Mobile Engineer and Mobile Team Lead with 6+ years of experience building Android and Flutter products across banking, VoIP, enterprise and e-commerce." />
-  <meta name="keywords" content="Abdul Kayuem, Senior Mobile Engineer, Mobile Team Lead, Android Developer, Flutter Developer, Kotlin, Java, Dart, fintech, VoIP, enterprise mobile, Clean Architecture" />
+  <meta name="description" content="Abdul Kayuem is a Senior Mobile Engineer and Team Lead with 6+ years building Android and Flutter applications for banking, VoIP, enterprise and e-commerce." />
   <meta name="author" content="Abdul Kayuem" />
   <link rel="canonical" href="https://kayuemkhan.github.io/abdulportfolio/" />
   <link rel="icon" href="/abdulportfolio/favicon.svg" type="image/svg+xml" />
@@ -17,14 +16,15 @@
 
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Abdul Kayuem | Senior Mobile Engineer &amp; Mobile Team Lead" />
-  <meta property="og:description" content="Senior Mobile Engineer and Mobile Team Lead with 6+ years of experience building Android and Flutter products across banking, VoIP, enterprise and e-commerce." />
-  <meta property="og:image" content="https://kayuemkhan.github.io/abdulportfolio/social-preview.svg" />
+  <meta property="og:description" content="Abdul Kayuem is a Senior Mobile Engineer and Team Lead with 6+ years building Android and Flutter applications for banking, VoIP, enterprise and e-commerce." />
+  <meta property="og:image" content="https://kayuemkhan.github.io/abdulportfolio/assets/abdul-kayuem-social-preview.png" />
   <meta property="og:image:alt" content="Abdul Kayuem, Senior Mobile Engineer and Mobile Team Lead" />
   <meta property="og:url" content="https://kayuemkhan.github.io/abdulportfolio/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Abdul Kayuem | Senior Mobile Engineer &amp; Mobile Team Lead" />
-  <meta name="twitter:description" content="Senior Mobile Engineer and Mobile Team Lead with 6+ years of experience building Android and Flutter products across banking, VoIP, enterprise and e-commerce." />
-  <meta name="twitter:image" content="https://kayuemkhan.github.io/abdulportfolio/social-preview.svg" />
+  <meta name="twitter:description" content="Abdul Kayuem is a Senior Mobile Engineer and Team Lead with 6+ years building Android and Flutter applications for banking, VoIP, enterprise and e-commerce." />
+  <meta name="twitter:image" content="https://kayuemkhan.github.io/abdulportfolio/assets/abdul-kayuem-social-preview.png" />
+  <meta name="twitter:image:alt" content="Abdul Kayuem, Senior Mobile Engineer and Mobile Team Lead" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,7 +35,6 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Abdul Kayuem",
-    "alternateName": "Abdul Kayuem",
     "jobTitle": "Senior Mobile Engineer and Mobile Team Lead",
     "url": "https://kayuemkhan.github.io/abdulportfolio/",
     "image": "https://kayuemkhan.github.io/abdulportfolio/assets/abdul-kayuem.jpg",
@@ -46,7 +45,27 @@
       "https://github.com/Kayuemkhan",
       "https://medium.com/@abdulkayuem007"
     ],
-    "knowsAbout": ["Kotlin", "Java", "Android", "Flutter", "Dart", "MVVM", "Clean Architecture", "VoIP", "Fintech", "Mobile Architecture"]
+    "knowsAbout": ["Kotlin", "Java", "Android", "Flutter", "Dart", "MVVM", "Clean Architecture", "VoIP", "Fintech", "Mobile Architecture"],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Daffodil International University"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Genuity Systems Limited"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Abdul Kayuem Portfolio",
+    "url": "https://kayuemkhan.github.io/abdulportfolio/",
+    "author": {
+      "@type": "Person",
+      "name": "Abdul Kayuem"
+    }
   }
   </script>
 
@@ -117,7 +136,7 @@
     .cover {
       position: relative;
       min-height: 280px;
-      background-image: linear-gradient(90deg, rgba(17, 24, 39, .72), rgba(17, 24, 39, .36) 55%, rgba(17, 24, 39, .12)), url('/abdulportfolio/assets/network-hero.png?v=1');
+      background-image: linear-gradient(90deg, rgba(17, 24, 39, .72), rgba(17, 24, 39, .36) 55%, rgba(17, 24, 39, .12)), url('/abdulportfolio/assets/network-hero.jpg');
       background-size: cover;
       background-position: center 36%;
       display: flex;
@@ -775,6 +794,46 @@
       }
     }
 
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #60a5fa;
+      outline-offset: 3px;
+    }
+
+    .hero-support {
+      max-width: 830px;
+      margin: 0 0 10px;
+      color: var(--text);
+      font-size: clamp(18px, 2vw, 23px);
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .metric-note {
+      display: block;
+      margin-top: 5px;
+      color: var(--soft);
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .case-study-actions { margin-top: auto; padding-top: 18px; }
+
+    .brand-cover.full-bleed picture { display: block; width: 100%; height: 100%; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
   </style>
 </head>
 <body>
@@ -783,7 +842,7 @@
   <header class="topbar" aria-label="Primary navigation">
     <div class="container nav">
       <a class="brand" href="#top" aria-label="Abdul Kayuem portfolio home">
-        <img class="brand-logo" src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="AK logo" />
+        <img class="brand-logo" src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="Abdul Kayuem" width="38" height="38" />
         <span>Abdul Kayuem <small>Senior Mobile Engineer</small></span>
       </a>
       <nav class="nav-links" aria-label="Portfolio sections">
@@ -791,7 +850,7 @@
         <a href="#case-studies">Case Studies</a>
         <a href="#expertise">Expertise</a>
         <a href="#opensource">Open Source</a>
-        <a href="#writing">Writing</a>
+        <a href="/abdulportfolio/writing/">Writing</a>
         <a href="#contact">Contact</a>
         <a class="resume" href="/abdulportfolio/assets/Abdul-Kayuem-CV.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
       </nav>
@@ -803,23 +862,24 @@
       <div class="container">
         <div class="shell">
           <div class="cover" role="img" aria-label="Abdul Kayuem portfolio cover">
-            <div class="cover-rs-logo" aria-hidden="true"><img src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="" loading="eager" /></div>
+            <div class="cover-rs-logo" aria-hidden="true"><img src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="" width="98" height="98" loading="eager" /></div>
             <div class="cover-label">
               <strong>Senior Mobile Engineer &middot; Mobile Team Lead</strong>
-              <span class="availability"><span class="pulse"></span>Open to senior mobile, mobile lead and product-engineering opportunities.</span>
+              <span class="availability"><span class="pulse"></span>Based in Dhaka, Bangladesh and open to senior mobile, mobile lead and product-engineering opportunities.</span>
             </div>
           </div>
 
           <div class="intro">
             <aside class="avatar-card" aria-label="Profile image">
-              <img class="avatar" src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="Abdul Kayuem profile photo" loading="eager" />
+              <img class="avatar" src="/abdulportfolio/assets/abdul-kayuem.jpg?v=2" alt="Abdul Kayuem profile photo" width="188" height="188" loading="eager" fetchpriority="high" />
               <div class="profile-caption">AK portfolio identity</div>
             </aside>
 
             <div>
               <div class="eyebrow">Senior Mobile Engineer &middot; Mobile Team Lead</div>
-              <h1>Building secure mobile products for fintech, VoIP and enterprise systems.</h1>
-              <p class="lead">I&rsquo;m Abdul Kayuem, a Mobile Team Lead and Senior Software Engineer with 6+ years of experience delivering production Android and Flutter applications across banking, real-time communication, enterprise and e-commerce.</p>
+              <h1>Abdul Kayuem &mdash; Senior Mobile Engineer &amp; Mobile Team Lead</h1>
+              <p class="hero-support">Building secure Android and Flutter products for banking, VoIP and enterprise systems.</p>
+              <p class="lead">I&rsquo;m Abdul Kayuem, a Senior Mobile Engineer and Mobile Team Lead with 6+ years of experience delivering production Android and Flutter applications. I specialize in mobile architecture, application security, real-time communication, legacy modernization and end-to-end product delivery across banking, VoIP, enterprise and e-commerce.</p>
               <div class="actions">
                 <a class="button primary" href="#case-studies">View Case Studies</a>
                 <a class="button" href="/abdulportfolio/assets/Abdul-Kayuem-CV.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
@@ -829,10 +889,10 @@
                 <a href="https://github.com/Kayuemkhan" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="mailto:abdulkayuem007@gmail.com">Email</a>
               </div>
-              <div class="metrics" aria-label="Career metrics">
+              <div class="metrics" aria-label="Career metrics. Product reach reflects products Abdul Kayuem contributed to, not products built entirely by him.">
                 <div class="metric"><strong>6+</strong><span>Years engineering</span></div>
                 <div class="metric"><strong>15+</strong><span>Production Apps</span></div>
-                <div class="metric"><strong>4M+</strong><span>Users reached</span></div>
+                <div class="metric"><strong>4M+</strong><span>Users Across Contributed Products</span><span class="metric-note">Products I contributed to</span></div>
                 <div class="metric"><strong>Android + Flutter</strong><span>Mobile platforms</span></div>
                 <div class="metric"><strong>Banking + VoIP</strong><span>Systems</span></div>
               </div>
@@ -850,17 +910,17 @@
         </div>
         <div class="grid-3">
           <article class="card focus-card">
-            <img class="card-cover-img" src="/abdulportfolio/assets/focus-mobile.png?v=1" alt="Android and Flutter engineering workspace" loading="lazy" />
+            <img class="card-cover-img" src="/abdulportfolio/assets/focus-mobile.jpg" alt="Android and Flutter engineering workspace" width="1672" height="941" loading="lazy" decoding="async" />
             <h3>Android &amp; Flutter engineering</h3>
             <p>Native Android and Flutter delivery with Kotlin, Dart, Clean Architecture, performance tuning, and reliable production releases.</p>
           </article>
           <article class="card focus-card">
-            <img class="card-cover-img" src="/abdulportfolio/assets/focus-realtime.png?v=1" alt="Secure real-time systems visual" loading="lazy" />
+            <img class="card-cover-img" src="/abdulportfolio/assets/focus-realtime.jpg" alt="Secure real-time systems visual" width="1672" height="941" loading="lazy" decoding="async" />
             <h3>Real-time &amp; secure systems</h3>
             <p>VoIP, SIP/RTP, REST APIs, Firebase, secure authentication, local storage, and responsive real-time mobile experiences.</p>
           </article>
           <article class="card focus-card">
-            <img class="card-cover-img" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22520%22%20viewBox%3D%220%200%201200%20520%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23111827%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23059669%22/%3E%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22r%22%20cx%3D%2280%25%22%20cy%3D%2220%25%22%20r%3D%2265%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23a7f3d0%22%20stop-opacity%3D%220.55%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23g%29%22/%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23r%29%22/%3E%0A%20%20%3Cg%20opacity%3D%220.22%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%222%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M80%20390h1040%22/%3E%3Cpath%20d%3D%22M80%20320h1040%22/%3E%3Cpath%20d%3D%22M80%20250h1040%22/%3E%3Cpath%20d%3D%22M80%20180h1040%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M160%2080v360%22/%3E%3Cpath%20d%3D%22M360%2080v360%22/%3E%3Cpath%20d%3D%22M560%2080v360%22/%3E%3Cpath%20d%3D%22M760%2080v360%22/%3E%3Cpath%20d%3D%22M960%2080v360%22/%3E%0A%20%20%3C/g%3E%0A%20%20%3Cg%20fill%3D%22%23ffffff%22%3E%0A%20%20%20%20%3Crect%20x%3D%2288%22%20y%3D%2278%22%20width%3D%2258%22%20height%3D%2258%22%20rx%3D%2218%22%20opacity%3D%220.94%22/%3E%0A%20%20%20%20%3Crect%20x%3D%22166%22%20y%3D%2294%22%20width%3D%22210%22%20height%3D%2216%22%20rx%3D%228%22%20opacity%3D%220.72%22/%3E%0A%20%20%20%20%3Crect%20x%3D%22166%22%20y%3D%22122%22%20width%3D%22122%22%20height%3D%2212%22%20rx%3D%226%22%20opacity%3D%220.46%22/%3E%0A%20%20%20%20%3Ctext%20x%3D%2288%22%20y%3D%22300%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22800%22%20letter-spacing%3D%22-2%22%3EDeveloper%20experience%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%2292%22%20y%3D%22356%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22600%22%20opacity%3D%220.78%22%3ELibraries%20%C2%B7%20CI/CD%20%C2%B7%20Mentoring%3C/text%3E%0A%20%20%3C/g%3E%0A%20%20%3Cg%20transform%3D%22translate%28850%20275%29%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.9%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M0%2090%20L90%200%20L180%2090%22/%3E%3Cpath%20d%3D%22M55%2090%20L90%2055%20L125%2090%22%20opacity%3D%220.55%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="Developer experience cover" loading="lazy" />
+            <img class="card-cover-img" src="/abdulportfolio/assets/developer-experience.svg" alt="Developer experience cover" width="1200" height="520" loading="lazy" decoding="async" />
             <h3>Developer experience</h3>
             <p>Open-source libraries, reusable SDKs, CI/CD workflows, code review, technical writing, mentoring, and systems that help other engineers move faster.</p>
           </article>
@@ -869,16 +929,18 @@
     </section>
 
     <section id="work"><div class="container"><div class="section-head"><span class="kicker">Experience</span><h2>Work experience timeline</h2></div><div class="timeline" aria-label="Professional experience timeline">
-<article class="timeline-item"><div class="time">Oct 2022 — Present</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Genuity Systems Limited</h3><div class="mini">Mobile Team Lead / Senior Software Engineer · Bangladesh</div></div></div><span class="badge">Banking &amp; VoIP</span></div><ul class="clean"><li>Lead mobile planning, architecture, code reviews and mentoring across banking, VoIP, wallboard and property-management products.</li><li>Deliver Android work for Dhaka Bank Go, including secure REST API integration, legacy-code improvement and architecture modernization.</li><li>Develop and support PBX communication features using SIP, RTP, UDP and Android background services.</li></ul><div class="pill-row"><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Android</span><span class="pill">MVVM</span><span class="pill">Clean Architecture</span><span class="pill">VoIP</span></div></div></article>
-<article class="timeline-item"><div class="time">Dec 2020 — Oct 2022</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Troyee Bangladesh</h3><div class="mini">Flutter Developer · Bangladesh</div></div></div><span class="badge">Enterprise delivery</span></div><ul class="clean"><li>Developed Flutter enterprise and HRM applications using GetX and reusable components.</li><li>Integrated REST APIs, Agora video communication and Firebase services for product features.</li><li>Worked with requirements, testing, production debugging and release delivery.</li></ul><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">GetX</span><span class="pill">Agora</span><span class="pill">Firebase</span></div></div></article>
-<article class="timeline-item"><div class="time">Jun 2020 — Dec 2020</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Appdevs Bangladesh</h3><div class="mini">Flutter Developer — Contract · Bangladesh</div></div></div><span class="badge">E-commerce</span></div><ul class="clean"><li>Developed Picky, a consumer e-commerce Flutter application with 50K+ verified Google Play downloads.</li><li>Built Flutter product flows with REST APIs, Firebase and payment integration.</li></ul><div class="pill-row"><span class="pill">Flutter</span><span class="pill">REST APIs</span><span class="pill">Payment integration</span><span class="pill">Firebase</span></div></div></article>
+<article class="timeline-item"><div class="time">Oct 2022 — Present</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Genuity Systems Limited</h3><div class="mini">Mobile Team Lead / Senior Software Engineer · Bangladesh</div></div></div><span class="badge">Banking &amp; VoIP</span></div><ul class="clean"><li>Lead mobile planning, architecture discussions, code reviews and mentoring across banking, VoIP, wallboard and property-management products.</li><li>Modernize Android code for Dhaka Bank Go through Kotlin adoption, secure REST API integration and architecture improvements.</li><li>Develop and maintain PBX communication features using SIP, RTP, UDP and Android background services.</li><li>Diagnose production issues and support Android-version compatibility across live mobile products.</li></ul><div class="pill-row"><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Android</span><span class="pill">MVVM</span><span class="pill">Clean Architecture</span><span class="pill">VoIP</span></div></div></article>
+<article class="timeline-item"><div class="time">Dec 2020 — Oct 2022</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Troyee Bangladesh</h3><div class="mini">Flutter Developer · Bangladesh</div></div></div><span class="badge">Enterprise delivery</span></div><ul class="clean"><li>Designed and delivered Flutter enterprise and HRM workflows with GetX and reusable components.</li><li>Integrated REST APIs, Agora video communication and Firebase services for product features.</li><li>Contributed to requirements analysis, testing, production debugging and release delivery.</li></ul><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">GetX</span><span class="pill">Agora</span><span class="pill">Firebase</span></div></div></article>
+<article class="timeline-item"><div class="time">Jun 2020 — Dec 2020</div><div class="node"></div><div class="role card"><div class="role-head"><div class="company"><div><h3>Appdevs Bangladesh</h3><div class="mini">Flutter Developer — Contract · Bangladesh</div></div></div><span class="badge">E-commerce</span></div><ul class="clean"><li>Delivered Flutter product flows for Picky, a consumer e-commerce application with 50K+ verified Google Play downloads.</li><li>Integrated REST APIs and Firebase services to support mobile commerce workflows.</li><li>Contributed to payment integration and release-ready customer experiences.</li></ul><div class="pill-row"><span class="pill">Flutter</span><span class="pill">REST APIs</span><span class="pill">Payment integration</span><span class="pill">Firebase</span></div></div></article>
 </div></div></section>
 
-    <section id="case-studies"><div class="container"><div class="section-head"><span class="kicker">Case studies</span><h2>Mobile products built for real-world complexity</h2></div><div class="grid-3">
-<article class="card product-card"><span class="label">Banking / Fintech</span><h3>Dhaka Bank Go</h3><p>Production Android delivery for a regulated banking product, including secure REST API integration, legacy-code improvement and architecture modernization.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">MVVM</span><span class="pill">Clean Architecture</span></div></article>
-<article class="card product-card"><span class="label">VoIP / Real-time communication</span><h3>PBX App</h3><p>Native Android mobile communication using SIP, RTP and UDP, with background services and real-time call-flow considerations.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Kotlin</span><span class="pill">SIP</span><span class="pill">RTP</span><span class="pill">UDP</span></div></article>
-<article class="card product-card"><span class="label">E-commerce</span><h3>Picky — Online Shopping BD</h3><p>Flutter e-commerce delivery with GetX, Firebase, REST APIs and payment integration; 50K+ verified downloads.</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">GetX</span><span class="pill">Firebase</span><span class="pill">Payment integration</span></div></article>
-<article class="card product-card"><span class="label">Enterprise / HRM</span><h3>Enterprise &amp; HRM Apps</h3><p>Flutter workflows for enterprise and HRM use cases, using reusable components, GetX, Agora, Firebase and REST APIs.</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">GetX</span><span class="pill">Agora</span><span class="pill">Firebase</span><span class="pill">REST APIs</span></div></article>
+<section id="engineering-leadership"><div class="container"><div class="section-head"><span class="kicker">Engineering leadership</span><h2>Technical direction that supports reliable delivery.</h2><p>As a Mobile Team Lead, I contribute beyond feature implementation by supporting architecture decisions, technical planning, code reviews, developer mentoring, production troubleshooting and coordination across product, backend, QA and client-facing teams.</p></div><div class="grid-3"><article class="card"><h3>Architecture and planning</h3><p>Mobile architecture planning, technical task breakdown and documentation that make implementation work easier to understand and support.</p></article><article class="card"><h3>Quality and team support</h3><p>Code reviews, developer mentoring and practical production troubleshooting across Android and Flutter delivery.</p></article><article class="card"><h3>Delivery coordination</h3><p>Client requirement discussions, release coordination and cross-functional collaboration with product, backend and QA teams.</p></article></div></div></section>
+
+<section id="case-studies"><div class="container"><div class="section-head"><span class="kicker">Case studies</span><h2>Mobile products built for real-world complexity</h2><p>Selected, confidentiality-safe examples of product delivery, technical decisions and production responsibility.</p></div><div class="grid-3">
+<article class="card product-card"><span class="label">Banking / Fintech</span><h3>Dhaka Bank Go</h3><p>Production Android delivery for a regulated banking product, including secure REST API integration, legacy-code improvement and architecture modernization.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">MVVM</span><span class="pill">Clean Architecture</span></div><div class="case-study-actions"><a class="button" href="/abdulportfolio/case-studies/dhaka-bank-go/">Read the Dhaka Bank Go case study</a></div></article>
+<article class="card product-card"><span class="label">VoIP / Real-time communication</span><h3>PBX App</h3><p>Native Android mobile communication using SIP, RTP and UDP, with background services and real-time call-flow considerations.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Kotlin</span><span class="pill">SIP</span><span class="pill">RTP</span><span class="pill">UDP</span></div><div class="case-study-actions"><a class="button" href="/abdulportfolio/case-studies/android-pbx-voip/">Read the Android PBX and VoIP case study</a></div></article>
+<article class="card product-card"><span class="label">E-commerce</span><h3>Picky &mdash; Online Shopping BD</h3><p>Flutter e-commerce delivery with GetX, Firebase, REST APIs and payment integration; 50K+ verified downloads.</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">GetX</span><span class="pill">Firebase</span><span class="pill">Payment integration</span></div><div class="case-study-actions"><a class="button" href="/abdulportfolio/case-studies/picky-flutter-ecommerce/">Read the Picky e-commerce case study</a></div></article>
+<article class="card product-card"><span class="label">Enterprise / HRM</span><h3>Enterprise &amp; HRM Apps</h3><p>Flutter workflows for enterprise and HRM use cases, using reusable components, GetX, Agora, Firebase and REST APIs.</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">GetX</span><span class="pill">Agora</span><span class="pill">Firebase</span><span class="pill">REST APIs</span></div><div class="case-study-actions"><a class="button" href="/abdulportfolio/case-studies/enterprise-flutter-apps/">Read the enterprise Flutter case study</a></div></article>
 </div></div></section>
 
     <section id="expertise">
@@ -915,9 +977,9 @@
   <div class="container">
     <div class="section-head"><span class="kicker">Open source</span><h2>Android, Flutter &amp; developer contributions</h2><p>Selected public projects and reusable tooling from my GitHub profile.</p></div>
     <div class="grid-3">
-      <article class="card library-card"><h3>Expense Tracker</h3><p>A privacy-first Flutter personal-finance application with budgets, fast expense logging, category and weekly trends, and an impulse-purchase cooldown.</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">Personal finance</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/expensetracker" target="_blank" rel="noopener noreferrer">Repository</a></div></article>
-      <article class="card library-card"><h3>Freshness Detector</h3><p>An Android machine-learning project that classifies six fruit and vegetable types as fresh or stale using an on-device TensorFlow Lite model.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Java</span><span class="pill">TensorFlow Lite</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/Freshness-Detector" target="_blank" rel="noopener noreferrer">Repository</a></div></article>
-      <article class="card library-card"><h3>EasySharedPref</h3><p>A lightweight Android SharedPreferences utility that simplifies local data initialization, reading, and writing.</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Java</span><span class="pill">SharedPreferences</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/easysharedpref" target="_blank" rel="noopener noreferrer">Repository</a></div></article>
+      <article class="card library-card"><h3>Expense Tracker</h3><p>A privacy-first Flutter personal-finance application with budgets, fast expense logging, category and weekly trends, and an impulse-purchase cooldown.</p><p class="mini">Status: public repository</p><div class="pill-row"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">Personal finance</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/expensetracker" target="_blank" rel="noopener noreferrer">View Expense Tracker repository</a></div></article>
+      <article class="card library-card"><h3>Freshness Detector</h3><p>An Android machine-learning project that classifies six fruit and vegetable types as fresh or stale using an on-device TensorFlow Lite model.</p><p class="mini">Status: public repository</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Java</span><span class="pill">TensorFlow Lite</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/Freshness-Detector" target="_blank" rel="noopener noreferrer">View Freshness Detector repository</a></div></article>
+      <article class="card library-card"><h3>EasySharedPref</h3><p>A lightweight Android utility that simplifies SharedPreferences initialization, reading and writing.</p><p class="mini">Status: public repository</p><div class="pill-row"><span class="pill">Android</span><span class="pill">Java</span><span class="pill">SharedPreferences</span></div><div class="card-actions"><a class="button" href="https://github.com/Kayuemkhan/easysharedpref" target="_blank" rel="noopener noreferrer">View EasySharedPref repository</a></div></article>
       <article class="card library-card"><h3>DevSonket</h3><p>A Bengali developer resource and cheatsheet project, contributing accessible learning material for Bangladesh&rsquo;s developer community.</p><div class="pill-row"><span class="pill">Developer resources</span><span class="pill">Community</span><span class="pill">Bangla</span></div><div class="card-actions"><a class="button" href="https://github.com/devsonket/devsonket.github.io" target="_blank" rel="noopener noreferrer">View contribution</a></div></article>    </div>
   </div>
 </section>
@@ -927,7 +989,7 @@
     <div class="section-head"><span class="kicker">Academic</span><h2>Academic background</h2></div>
     <div class="grid-2">
       <article class="card edu-card">
-        <div class="brand-cover full-bleed"><img src="/abdulportfolio/assets/diu-graduation.png?v=1" alt="Abdul Kayuem at Daffodil International University graduation" loading="lazy" /></div>
+        <div class="brand-cover full-bleed"><picture><source srcset="/abdulportfolio/assets/diu-graduation.jpg" type="image/jpeg" /><img src="/abdulportfolio/assets/diu-graduation.png" alt="Abdul Kayuem at Daffodil International University graduation" width="1087" height="1447" loading="lazy" decoding="async" /></picture></div>
         <h3>Daffodil International University</h3>
         <p>B.Sc. in Computer Science &amp; Engineering · 2017–2020 · Dhaka, Bangladesh</p>
       </article>
@@ -935,58 +997,29 @@
   </div>
 </section>
 
-    <!-- Previous writing and contact card markup retained here as a non-rendered design reference.
-    <section id="writing">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Writing</span>
-          <h2>Engineering blogs & technical writing</h2>
-        </div>
-        <div class="grid-2">
-          <article class="card blog-card"><div class="brand-cover full-bleed"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22520%22%20viewBox%3D%220%200%201200%20520%22%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23111827%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232563eb%22/%3E%3C/linearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%2275%25%22%20cy%3D%2220%25%22%20r%3D%2260%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322c55e%22%20stop-opacity%3D%22.55%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2322c55e%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23r%29%22/%3E%0A%20%20%3Cg%20opacity%3D%22.18%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M70%20380h1060M70%20300h1060M70%20220h1060M70%20140h1060%22/%3E%3Cpath%20d%3D%22M180%2070v390M420%2070v390M660%2070v390M900%2070v390%22/%3E%3C/g%3E%0A%20%20%3Cg%20fill%3D%22%23fff%22%3E%3Crect%20x%3D%2286%22%20y%3D%2278%22%20width%3D%2266%22%20height%3D%2266%22%20rx%3D%2220%22%20opacity%3D%22.96%22/%3E%3Crect%20x%3D%22176%22%20y%3D%2292%22%20width%3D%22260%22%20height%3D%2218%22%20rx%3D%229%22%20opacity%3D%22.65%22/%3E%3Crect%20x%3D%22176%22%20y%3D%22124%22%20width%3D%22170%22%20height%3D%2214%22%20rx%3D%227%22%20opacity%3D%22.42%22/%3E%3Ctext%20x%3D%2286%22%20y%3D%22306%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22800%22%20letter-spacing%3D%22-2%22%3EPortfolio%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22360%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22650%22%20opacity%3D%22.78%22%3EEngineering%20articles%3C/text%3E%3C/g%3E%0A%3C/svg%3E" alt="Portfolio blog cover" loading="lazy" /></div><div class="blog-logo-row"><img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1611902473383/CDyAuTy75.png" alt="Portfolio icon" /><h3>Portfolio Blog</h3></div><p>Primary technical blog hosted on rommansabbir.com with Android, Kotlin, backend, architecture, and engineering notes.</p><div class="card-actions"><a class="button" href="https://kayuemkhan.github.io/abdulportfolio/" target="_blank" rel="noopener">Read Portfolio</a></div></article>
-          <article class="card blog-card"><div class="brand-cover full-bleed"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22520%22%20viewBox%3D%220%200%201200%20520%22%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23111827%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000000%22/%3E%3C/linearGradient%3E%3CradialGradient%20id%3D%22r%22%20cx%3D%2275%25%22%20cy%3D%2220%25%22%20r%3D%2260%25%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%236b7280%22%20stop-opacity%3D%22.55%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236b7280%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23g%29%22/%3E%3Crect%20width%3D%221200%22%20height%3D%22520%22%20fill%3D%22url%28%23r%29%22/%3E%0A%20%20%3Cg%20opacity%3D%22.18%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M70%20380h1060M70%20300h1060M70%20220h1060M70%20140h1060%22/%3E%3Cpath%20d%3D%22M180%2070v390M420%2070v390M660%2070v390M900%2070v390%22/%3E%3C/g%3E%0A%20%20%3Cg%20fill%3D%22%23fff%22%3E%3Crect%20x%3D%2286%22%20y%3D%2278%22%20width%3D%2266%22%20height%3D%2266%22%20rx%3D%2220%22%20opacity%3D%22.96%22/%3E%3Crect%20x%3D%22176%22%20y%3D%2292%22%20width%3D%22260%22%20height%3D%2218%22%20rx%3D%229%22%20opacity%3D%22.65%22/%3E%3Crect%20x%3D%22176%22%20y%3D%22124%22%20width%3D%22170%22%20height%3D%2214%22%20rx%3D%227%22%20opacity%3D%22.42%22/%3E%3Ctext%20x%3D%2286%22%20y%3D%22306%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2264%22%20font-weight%3D%22800%22%20letter-spacing%3D%22-2%22%3EMedium%3C/text%3E%3Ctext%20x%3D%2290%22%20y%3D%22360%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2228%22%20font-weight%3D%22650%22%20opacity%3D%22.78%22%3ETechnical%20writing%20archive%3C/text%3E%3C/g%3E%0A%3C/svg%3E" alt="Medium blog cover" loading="lazy" /></div><div class="blog-logo-row"><img src="https://cdn.worldvectorlogo.com/logos/medium-4.svg" alt="Medium icon" /><h3>Medium</h3></div><p>Technical writing archive and professional posts on Medium.</p><div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007" target="_blank" rel="noopener">Read Medium</a></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <div class="cta">
-          <span class="kicker" style="color:#93c5fd;">Contact</span>
-          <h2>Need a senior mobile engineer?</h2>
-          <p>Available for Android, Flutter, mobile lead, and remote engineering opportunities.</p>
-          <div class="actions">
-            <a class="button primary" href="mailto:abdulkayuem007@gmail.com"><span class="btn-icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M3 5.75A2.75 2.75 0 0 1 5.75 3h12.5A2.75 2.75 0 0 1 21 5.75v12.5A2.75 2.75 0 0 1 18.25 21H5.75A2.75 2.75 0 0 1 3 18.25V5.75Zm2.2.25 6.8 5.44L18.8 6H5.2Zm13.3 1.82-5.88 4.7a1 1 0 0 1-1.24 0L5.5 7.82v10.43c0 .41.34.75.75.75h11.5c.41 0 .75-.34.75-.75V7.82Z"/></svg></span>Email Me</a>
-            <a class="button" href="/abdulportfolio/assets/Abdul-Kayuem-CV.pdf" target="_blank" rel="noopener"><span class="btn-icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 3.75A1.75 1.75 0 0 1 8.75 2h5.79c.46 0 .9.18 1.24.51l3.71 3.71c.33.33.51.78.51 1.24v12.79A1.75 1.75 0 0 1 18.25 22H8.75A1.75 1.75 0 0 1 7 20.25V3.75Z" fill="currentColor" opacity="0.18"/><path d="M14.5 2.75V6A1.5 1.5 0 0 0 16 7.5h3.25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.75 11.25h6.5M9.75 14.75h6.5M9.75 18.25h4.25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Updated CV</a>
-            <a class="button" href="https://www.linkedin.com/in/abdulkayuem/" target="_blank" rel="noopener"><span class="btn-icon-svg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A2.01 2.01 0 1 0 5.3 7.02 2.01 2.01 0 0 0 5.25 3Zm4.06 5.5V20h3.37v-6.05c0-1.6.31-3.15 2.3-3.15 1.96 0 1.99 1.83 1.99 3.25V20H20.4v-6.64c0-3.26-.7-5.77-4.5-5.77-1.82 0-3.03 1-3.53 1.95h-.05V8.5H9.31Z"/></svg></span>LinkedIn</a>
-          </div>
-        </div>
-      </div>
-    </section>
-    -->
 
     <section id="writing">
       <div class="container">
         <div class="section-head">
           <span class="kicker">Writing</span>
           <h2>Engineering blogs &amp; technical writing</h2>
-          <p>Verified writing and professional notes published on Medium.</p>
+          <p>I write about Android, Flutter, mobile architecture and practical engineering lessons to help developers understand production-level concepts more clearly.</p>
         </div>
         <div class="grid-2">
           <article class="card blog-card">
             <h3>75 Red Flags for Android Developer Interview</h3>
             <p>Android career &middot; Jul 22, 2025</p>
-            <div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007/75-red-flags-for-android-developer-interview-aa190635a543" target="_blank" rel="noopener noreferrer">Read article</a></div>
+            <div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007/75-red-flags-for-android-developer-interview-aa190635a543" target="_blank" rel="noopener noreferrer">Read the Android interview article</a></div>
           </article>
           <article class="card blog-card">
             <h3>Understanding Pass by Value and Reference in Dart with Key Examples</h3>
             <p>Dart fundamentals &middot; Sep 19, 2024</p>
-            <div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007/understanding-pass-by-value-and-reference-in-dart-with-key-examples-3c2e7876d37b" target="_blank" rel="noopener noreferrer">Read article</a></div>
+            <div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007/understanding-pass-by-value-and-reference-in-dart-with-key-examples-3c2e7876d37b" target="_blank" rel="noopener noreferrer">Read the Dart fundamentals article</a></div>
           </article>
           <article class="card blog-card">
             <h3>More writing on Medium</h3>
             <p>Technical writing and professional updates from Abdul Kayuem.</p>
-            <div class="card-actions"><a class="button" href="https://medium.com/@abdulkayuem007" target="_blank" rel="noopener noreferrer">Visit Medium</a></div>
+            <div class="card-actions"><a class="button" href="/abdulportfolio/writing/">Browse all engineering writing</a><a class="button" href="https://medium.com/@abdulkayuem007" target="_blank" rel="noopener noreferrer">Visit Abdul on Medium</a></div>
           </article>
         </div>
       </div>
@@ -997,7 +1030,7 @@
         <div class="cta">
           <span class="kicker" style="color:#93c5fd;">Contact</span>
           <h2>Let&rsquo;s build reliable mobile products.</h2>
-          <p>Open to senior mobile, mobile lead and product-engineering opportunities.</p>
+          <p>Based in Dhaka, Bangladesh and open to senior mobile, mobile lead and product-engineering opportunities.</p>
           <div class="actions">
             <a class="button primary" href="mailto:abdulkayuem007@gmail.com">Email Abdul</a>
             <a class="button" href="/abdulportfolio/assets/Abdul-Kayuem-CV.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
