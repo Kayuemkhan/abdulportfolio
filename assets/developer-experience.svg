@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <radialGradient id="r" cx="80%" cy="20%" r="65%"><stop offset="0" stop-color="#a7f3d0" stop-opacity="0.55"/><stop offset="1" stop-color="#059669" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#g)"/>
+  <rect width="1200" height="520" fill="url(#r)"/>
+  <g opacity="0.22" fill="none" stroke="#ffffff" stroke-width="2">
+    <path d="M80 390h1040"/><path d="M80 320h1040"/><path d="M80 250h1040"/><path d="M80 180h1040"/>
+    <path d="M160 80v360"/><path d="M360 80v360"/><path d="M560 80v360"/><path d="M760 80v360"/><path d="M960 80v360"/>
+  </g>
+  <g fill="#ffffff">
+    <rect x="88" y="78" width="58" height="58" rx="18" opacity="0.94"/>
+    <rect x="166" y="94" width="210" height="16" rx="8" opacity="0.72"/>
+    <rect x="166" y="122" width="122" height="12" rx="6" opacity="0.46"/>
+    <text x="88" y="300" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-2">Developer experience</text>
+    <text x="92" y="356" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600" opacity="0.78">Libraries · CI/CD · Mentoring</text>
+  </g>
+  <g transform="translate(850 275)" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" opacity="0.9">
+    <path d="M0 90 L90 0 L180 90"/><path d="M55 90 L90 55 L125 90" opacity="0.55"/>
+  </g>
+</svg>
